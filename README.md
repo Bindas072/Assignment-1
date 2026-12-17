@@ -1,32 +1,88 @@
-# React + TypeScript + Vite
+# React + TypeScript Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## About the Project
+This project is built using React, TypeScript, and Vite. It demonstrates reusable components, TypeScript interfaces, basic styling, and page navigation using React Router.
 
-Currently, two official plugins are available:
+## Features
+- Reusable Button Component
+- Reusable Card Component
+- Header and Footer Layout
+- Home and About Pages
+- React Router Navigation
+- TypeScript Interfaces for Props
+- Tailwind CSS Styling
+- Button Click Functionality
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Folder Structure
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+src/
+├── components/
+│   ├── Elements/
+│   │   └── Button.tsx
+│   ├── Cards/
+│   │   └── Card.tsx
+│   └── Layout/
+│       ├── Header.tsx
+│       └── Footer.tsx
+├── pages/
+│   ├── Home.tsx
+│   └── About.tsx
+├── assets/
+│   └── NavLink.ts
+├── styles/
+├── utils/
+├── types/
+│   └── Globaltypes.ts
+└── App.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Technologies Used
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router DOM
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Bindas072/Assignment-1.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Assignment-1
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal to view the website.
+
+## TypeScript
+TypeScript interfaces are used to define component props and ensure type safety.
+
+## How to Use
+- Visit the Home page using the navigation bar.
+- Visit the About page using the navigation bar.
+- Explore the reusable Card and Button components.
+- Click the button to see the page-specific welcome message.
+
+## Author
+Sudipa Mondal
+
+## License
+This project is created for educational and assignment purposes.
